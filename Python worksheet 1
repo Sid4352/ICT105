@@ -1,0 +1,32 @@
+# ICT105 Worksheet 1 - Session 2
+
+# 1. Variable Declaration and Types
+a = 15
+b = 12
+
+print(type(a))  # Expected: <class 'int'>
+print(type(b))  # Expected: <class 'int'>
+
+# 2. Basic Arithmetic Operations
+print(a + b)  # Expected: 27
+print(a - b)  # Expected: 3
+print(a * b)  # Expected: 180
+print(a / b)  # Expected: 1.25
+
+# 3. Type Casting
+c = int(a / b)
+print(c)        # Expected: 1
+print(type(c))  # Expected: <class 'int'>
+
+c = float(c)
+print(c)        # Expected: 1.0
+print(type(c))  # Expected: <class 'float'>
+
+# 4. Strings
+message = "The result of a divided by b is "
+print(message + str(c))
+# Expected: The result of a divided by b is 1.0
+
+# 5. Comparison Operators
+print(a > b)   # Expected: True
+print(a == b)  # Expected: False
